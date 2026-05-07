@@ -1,7 +1,7 @@
 <?php
 define('DB_HOST', 'sql208.infinityfree.com');
 define('DB_PORT', '3306');
-define('DB_PASSWORD', 'Mct6DGdwcGb2');
+define('DB_PASSWORD', 'My_Password');
 define('DB_USER', 'if0_41808281');
 define('DB_DATABASE', 'if0_41808281_ticketingsys');
 
